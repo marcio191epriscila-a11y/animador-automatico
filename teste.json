@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-07T22:56:32",
+ "quando": "2026-12-16T00:14:00",
  "google": "ok",
  "cloudflare": "ok",
- "instagram": "faltando"
+ "instagram": "erro: HTTP 400: Invalid OAuth access token - Cannot parse access token"
 }
